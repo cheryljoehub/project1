@@ -5,7 +5,7 @@
 const LINKS = {
   faculty:      "https://twlewisccob.github.io/christmasfac/",
   careerFinder: "career.html",       // the career finder quiz page
-  jobs:         "https://twlewisccob.github.io/christmasjobs/",
+  jobs:         "https://cheryljoehub.github.io/jobpro/",
   wouldYouRather: "wyr.html",
   programs:     "degree.html"
 };
